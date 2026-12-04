@@ -691,5 +691,20 @@
     "exhibitions": ["2027 - Budapest, Gallery K - Exhibition space for Contemporary Art"],
     "exhibitions_hu": ["2027 - Budapest, K Galéria Kortárs Képzőművészeti Kiállítótér"],
     "available": true
+  },
+  {
+    "id": "035",
+    "title": "Saint Barbara Catholic Church, Tokodaltáró",
+    "title_hu": "Szent Borbála katolikus templom, Tokodaltáró",
+    "year": 2026,
+    "technique": "mixed_oil",
+    "dimensions": "50 × 70 cm",
+    "support": "canvas",
+    "description": "The Hungarian General Coal Mining Company commissioned its construction in 1924 in a community of miners. Its patron is Saint Barbara, the patron saint of miners.",
+    "description_hu": "A Magyar Általános Kőszénbánya Rt. építtette 1924-ben a bányászlakta településen. Védőszentje a bányászok patrónája, Szent Borbála.",
+    "tags": ["cityscape"],
+    "exhibitions": [],
+    "exhibitions_hu": [],
+    "available": true
   }
 ]
